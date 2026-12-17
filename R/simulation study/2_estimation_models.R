@@ -8,7 +8,6 @@
 #                --   ESTIMATION MODEL  --
 #####################################################################
 
-setwd("~/Documents/PROJECTS/CIBB26_falco/R_v2_oct26/simulation study")
 source('../src/gibbs_bcf_spike_slab.R')
 source('../src/gibbs_bcf_spike_slab_Ybinary.R')
 source('../src/gibbs_bcf_spike_pmom.R')
