@@ -8,8 +8,6 @@
 #                --   GENERATING DATA  --
 #####################################################################
 
-setwd("~/Documents/PROJECTS/CIBB26_falco/R_v2_oct26/simulation study")
-
 library(mvtnorm)
 n_rep = 100
 
